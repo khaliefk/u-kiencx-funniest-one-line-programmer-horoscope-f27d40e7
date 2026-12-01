@@ -1,6 +1,6 @@
 import os
 
-LINE = "Libra: Venus in your seventh house says reply gently today; your LGTM rubber stamp will finally read past the title and discover principles."
+LINE = "Libra: Venus in your seventh house says reply gently today; your LGTM rubber stamp will read past the title, spot a missing test, and kindly block the merge."
 
 
 def main() -> None:
